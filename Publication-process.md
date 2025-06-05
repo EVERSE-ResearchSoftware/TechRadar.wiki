@@ -17,7 +17,7 @@ If the PR is accepted, you may merge it.
 
 The contribution will not be visible in the TechRadar before the next release.
 
-## TechRadar releases
+# TechRadar releases
 
 Regularly (every ~6 months), the curation team will process the catalog into a list of markdown files using a dedicated script.
 The markdown files should be added in a new directory named after the date. This will automatically create a new version of the TechRadar.
