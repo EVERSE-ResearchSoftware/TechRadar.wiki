@@ -19,7 +19,13 @@ The contribution will not be visible in the TechRadar before the next release.
 
 # TechRadar releases
 
-Regularly (every ~6 months), the curation team will process the catalog into a list of markdown files using a dedicated script.
-The markdown files should be added in a new directory named after the date. This will automatically create a new version of the TechRadar.
+Regularly (every ~6 months), the curation team will process the catalogue to make a new release. Here are the steps:
 
-After doing so, a new GitHub release should be made, which will also make a new release as Zenodo record. 
+1. manually run the json-to-md script
+1. check that everything is fine for this new release, locally running the TechRadar and visually checking the result
+1. open PR to add new markdown files 
+    - merge when ready
+    - these will appear as a new version in the TechRadar 
+1. make a GitHub release
+    - this should produce a new Zenodo record
+
