@@ -11,6 +11,8 @@ To curate the tools and services, please:
 
 - make sure that the metadata are correctly filled and that they describe the tool or service accurately.
 
+- to help you decide on the Software Tier, please refer to https://zenodo.org/records/7248877 and use the _low_, _medium_ and _high_ levels. E.g. _Version control_ concerns all tiers, while _Risk analysis_ would be important to _Research Infrastructure Software_ only.
+
 You may request changes to the contribution to meet our requirements.
 
 If the PR is accepted, you may merge it.
